@@ -1,0 +1,40 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variablen (sensitive Daten)
+terraform.tfvars
+secrets.auto.tfvars
+*.auto.tfvars
+!example.tfvars
+
+# Environment Files
+*.env
+!aws_config.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Backups
+*.backup
+*.bak
+
+
+.venv/
+venv/
